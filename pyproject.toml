@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zotero-paperdesk"
+version = "0.1.0"
+description = "One Markdown folder per Zotero paper, with an optional Notion index"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "hopo55" }]
+dependencies = ["requests>=2.25", "PyYAML>=5.4"]
+keywords = ["zotero", "obsidian", "notion", "better-bibtex", "research"]
+
+[project.scripts]
+paperdesk = "zotero_paperdesk.cli:main"
+
+[project.urls]
+Source = "https://github.com/hopo55/zotero-paperdesk"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+zotero_paperdesk = ["data/*"]
