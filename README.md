@@ -12,7 +12,7 @@ It runs outside any editor, so the result works with Obsidian, VS Code, `grep`, 
 
 ## Example
 
-Output for two papers tagged in Zotero:
+Output for two papers tagged in Zotero, with those tags listed under `topics:` in `paperdesk.yaml`:
 
 ```console
 $ paperdesk import
@@ -77,6 +77,7 @@ To run it automatically, put it in cron, launchd or Task Scheduler.
 - Nothing is deleted. `import --prune` moves papers that left Zotero into `papers/_removed/`,
   and stops if more than half of them look removed.
 - A deleted folder is not recreated unless you pass `--all`.
+- `--prune` is only as accurate as the library listing. Set `export_file` (see Limits) before using it.
 
 ## Topics
 
