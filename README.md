@@ -10,6 +10,37 @@ papers/2024-CVPR-Title of the paper/
 
 It runs outside any editor, so the result works with Obsidian, VS Code, `grep`, or an AI coding agent.
 
+## Example
+
+Output for two papers tagged in Zotero:
+
+```console
+$ paperdesk import
+2 items in the library
+  + 2017-NeurIPS-Attention Is All You Need
+  + 2016-CVPR-Deep Residual Learning for Image Recognition
+done: created 2, skipped 0, duplicates 0, no pdf 0, pdfs added 0, topics added 0
+$ paperdesk validate
+2 notes, 0 errors, 0 warnings
+```
+
+Frontmatter of one `summary.md` (shortened):
+
+```yaml
+title: Attention Is All You Need
+type: paper
+citekey: vaswani2017
+topics:
+- Natural Language Processing
+authors:
+- Vaswani, Ashish
+venue: NeurIPS
+year: 2017
+status: to-read
+zotero: zotero://select/library/items/AB12CD34
+pdf: 2017-NeurIPS-Attention Is All You Need.pdf
+```
+
 ## How it differs
 
 | Tool | What it does | What paperdesk does instead |
