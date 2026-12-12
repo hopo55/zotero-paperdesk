@@ -104,7 +104,7 @@ no longer exists; try it with `--dry-run` first.
 ## Limits
 
 - `import` was tested on macOS against a real library. Notion writes are covered by mocked tests and a dry run only.
-- Linux and Windows are untested.
+- On Linux only the unit tests have been run (Python 3.9 and 3.12), not against a real Zotero. Windows is untested.
 - Without `export_file`, the library is read through Better BibTeX search, which is best effort.
   For an exact list, set up a *Better CSL JSON* auto-export and point `export_file` at it.
 - My Library only, not group libraries.
